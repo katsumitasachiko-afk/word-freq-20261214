@@ -1,7 +1,8 @@
 # word-freq-20261214
 
-[![Competition](https://img.shields.io/badge/make.fun-word_frequency-blue)](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636)
-[![Repository](https://img.shields.io/badge/GitHub-word--freq--20261214-black)](https://github.com/katsumitasachiko-afk/word-freq-20261214)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636.svg)](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636?utm_source=github&utm_medium=readme&utm_campaign=word-freq-20261214)
+[![Rank](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636/katsumitasachiko-afk/word-freq-20261214/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636?utm_source=github&utm_medium=rank_badge&utm_campaign=word-freq-20261214)
+[![Reward](https://make.fun/badge/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636/katsumitasachiko-afk/word-freq-20261214/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636?utm_source=github&utm_medium=reward_badge&utm_campaign=word-freq-20261214)
 [![Node 22](https://img.shields.io/badge/Node-22-green)](https://nodejs.org/)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
